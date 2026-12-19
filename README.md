@@ -6,6 +6,18 @@ MuStudio lets your Muse build inside Roblox Studio with you — models, scripts,
 
 ![MuStudio setup checklist](screenshot-checklist.png)
 
+## See it in action
+
+Ask Muse for a funny snail, approve the image, and MuStudio meshes it straight into your place:
+
+![Muse generates a funny snail reference image in MuStudio Activity](screenshot-snail-image.png)
+
+![The snail meshed into the place, shown in MuStudio Live Viewport](screenshot-snail-model.png)
+
+![The meshed snail in Roblox Studio](screenshot-snail-studio.png)
+
+![Playtesting in MuStudio Live Viewport](screenshot-playtest.png)
+
 ## What it does
 
 - **Setup checklist first** — MuStudio checks all 7 setup steps automatically and talks you through anything missing. When you're 7/7, it goes straight to Build.
