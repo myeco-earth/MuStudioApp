@@ -22,7 +22,7 @@ Ask Muse for a funny snail, approve the image, and MuStudio meshes it straight i
 
 - **Setup checklist first** — MuStudio checks all 7 setup steps automatically and talks you through anything missing. When you're 7/7, it goes straight to Build.
 - **Ask Muse to build** — describe a character, prop, building or game system in plain words. Muse generates a reference image, you click **Looks good**, and Muse meshes it into your place.
-- **Live Viewport** — see your Studio place inside MuStudio. Orbit, pan and zoom, take HQ screenshots.
+- **Live Viewport** — see your Studio place inside MuStudio. Orbit, pan and zoom while editing, take HQ screenshots. Press Play and the camera is handed back to you in Studio — zoom, arrow keys and Space work like normal.
 - **Activity feed** — images, meshed models and scripts appear in order, so you can see exactly what Muse made.
 - **Upload your own reference** — drag an image onto the card and Muse rebuilds from it.
 - **Say hello / Looks good reach Muse by themselves** — no copy/pasting messages back and forth.
@@ -39,7 +39,7 @@ Ask Muse for a funny snail, approve the image, and MuStudio meshes it straight i
 
 ## Install
 
-1. Download `MuStudio-Setup-0.6.8.exe` from the [latest release](../../releases/latest).
+1. Download `MuStudio-Setup-0.6.9.exe` from the [latest release](../../releases/latest).
 2. Run it once. Setup installs MuStudio and opens it for you.
 3. Work the setup checklist — it checks itself every few seconds and each row has one button that fixes it.
 4. When it asks, copy the address into your Muse chat, then paste the Muse connection token only on the secure page Muse sends you. Never paste it into chat, and never into the Studio plugin.
