@@ -39,7 +39,7 @@ Ask Muse for a funny snail, approve the image, and MuStudio meshes it straight i
 
 ## Install
 
-1. Download `MuStudio-Setup-0.6.9.exe` from the [latest release](../../releases/latest).
+1. Download `MuStudio-Setup.exe` from the [latest release](../../releases/latest).
 2. Run it once. Setup installs MuStudio and opens it for you.
 3. Work the setup checklist — it checks itself every few seconds and each row has one button that fixes it.
 4. When it asks, copy the address into your Muse chat, then paste the Muse connection token only on the secure page Muse sends you. Never paste it into chat, and never into the Studio plugin.
